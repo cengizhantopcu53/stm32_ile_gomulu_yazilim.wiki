@@ -1,10 +1,21 @@
+# Bit Shifting
+
+## Teori
+Bilgi edinmek için https://stackoverflow.com/questions/4058339/what-is-0xff-and-why-is-itshifted-24-times , https://www.javatpoint.com/java-and-0xff-example ,
+https://mkyong.com/java/java-and-0xff-example/ linkleri inceleyebiliriz. <br><br>
+
+## Kod Kısmı
 Örnek için gps koordinatlarını örnek alacağız. <br>
+
 Önce sayıyı tam ve ondalıklı sayı olarak ikiye ayırmamız gerekir. <br>
 <img src="https://github.com/cengizhantopcu53/stm32_ile_gomulu_yazilim/assets/64609951/44d1f13a-df30-4e33-9e3a-2fd2cf254089" width="300"> <br> 
+
 Bu sayının ondalıklı kısmını 8 bitlik 4 parçaya ayırmak için sağa kaydırma yapıyoruz. <br>
 <img src="https://github.com/cengizhantopcu53/stm32_ile_gomulu_yazilim/assets/64609951/9c5fad34-cfb8-4058-a526-1e0704f13c1c" width="300"> <br>
+
 Bu sayının ondalıklı kısmını 8 bitlik 4 parçasını birleştirmek için sola kaydırma yapıyoruz. <br>
 <img src="https://github.com/cengizhantopcu53/stm32_ile_gomulu_yazilim/assets/64609951/235ad1b3-f500-4151-9ff8-72c56753324f" width="300"> <br>
+
 Örnek için 28.85559632 sayısını ele aldık.. <br>
 <img src="https://github.com/cengizhantopcu53/stm32_ile_gomulu_yazilim/assets/64609951/127987d3-7357-4779-bfd6-db0e294f3a4f" width="400"> <br>
 <img src="https://github.com/cengizhantopcu53/stm32_ile_gomulu_yazilim/assets/64609951/0a15f03f-31dc-4c21-b7c0-f48469dcceff" width="400"> 
