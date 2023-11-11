@@ -1,5 +1,3 @@
-# Bit Shifting
-
 ## Teori
 Bilgi edinmek için https://stackoverflow.com/questions/4058339/what-is-0xff-and-why-is-itshifted-24-times , https://www.javatpoint.com/java-and-0xff-example ,
 https://mkyong.com/java/java-and-0xff-example/ linkleri inceleyebiliriz. <br><br>
