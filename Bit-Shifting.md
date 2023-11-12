@@ -20,15 +20,10 @@ Bu sayının ondalıklı kısmını 8 bitlik 4 parçasını birleştirmek için 
 
 ```c
 uint8_t buffer[5];
-
 float sayi;
-
 uint16_t tx_sayi_tam;
-
 int tx_sayi_virgul = 0;
-
 int tx_sayi_tam_1,tx_sayi_virgul_1;
-
 uint8_t rx_sayi_tam;
 uint32_t rx_sayi_virgul;
 
@@ -36,7 +31,6 @@ int main(void)
 {
   while (1)
   {
-
 	  sayi=28.85559632;
 
 	  tx_sayi_tam = sayi;
