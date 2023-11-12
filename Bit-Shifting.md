@@ -19,43 +19,6 @@ Bu sayının ondalıklı kısmını 8 bitlik 4 parçasını birleştirmek için 
 <img src="https://github.com/cengizhantopcu53/stm32_ile_gomulu_yazilim/assets/64609951/0a15f03f-31dc-4c21-b7c0-f48469dcceff" width="400"> 
 
 ```c
-/* Includes ------------------------------------------------------------------*/
-#include "main.h"
-
-/* Private includes ----------------------------------------------------------*/
-/* USER CODE BEGIN Includes */
-
-/* USER CODE END Includes */
-
-/* Private typedef -----------------------------------------------------------*/
-/* USER CODE BEGIN PTD */
-
-/* USER CODE END PTD */
-
-/* Private define ------------------------------------------------------------*/
-/* USER CODE BEGIN PD */
-/* USER CODE END PD */
-
-/* Private macro -------------------------------------------------------------*/
-/* USER CODE BEGIN PM */
-
-/* USER CODE END PM */
-
-/* Private variables ---------------------------------------------------------*/
-
-/* USER CODE BEGIN PV */
-
-/* USER CODE END PV */
-
-/* Private function prototypes -----------------------------------------------*/
-void SystemClock_Config(void);
-static void MX_GPIO_Init(void);
-/* USER CODE BEGIN PFP */
-
-/* USER CODE END PFP */
-
-/* Private user code ---------------------------------------------------------*/
-/* USER CODE BEGIN 0 */
 uint8_t buffer[5];
 
 float sayi;
@@ -68,47 +31,12 @@ int tx_sayi_tam_1,tx_sayi_virgul_1;
 
 uint8_t rx_sayi_tam;
 uint32_t rx_sayi_virgul;
-/* USER CODE END 0 */
 
-/**
-  * @brief  The application entry point.
-  * @retval int
-  */
 int main(void)
 {
-  /* USER CODE BEGIN 1 */
-
-  /* USER CODE END 1 */
-
-  /* MCU Configuration--------------------------------------------------------*/
-
-  /* Reset of all peripherals, Initializes the Flash interface and the Systick. */
-  HAL_Init();
-
-  /* USER CODE BEGIN Init */
-
-  /* USER CODE END Init */
-
-  /* Configure the system clock */
-  SystemClock_Config();
-
-  /* USER CODE BEGIN SysInit */
-
-  /* USER CODE END SysInit */
-
-  /* Initialize all configured peripherals */
-  MX_GPIO_Init();
-  /* USER CODE BEGIN 2 */
-
-  /* USER CODE END 2 */
-
-  /* Infinite loop */
-  /* USER CODE BEGIN WHILE */
   while (1)
   {
-    /* USER CODE END WHILE */
 
-    /* USER CODE BEGIN 3 */
 	  sayi=28.85559632;
 
 	  tx_sayi_tam = sayi;
@@ -132,6 +60,5 @@ int main(void)
 	  rx_sayi_virgul |= (uint32_t) buffer[3] << 8;
 	  rx_sayi_virgul |= (uint32_t) buffer[4];
   }
-  /* USER CODE END 3 */
 }
 ``` 
